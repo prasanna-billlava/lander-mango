@@ -1,0 +1,24 @@
+{
+  "name": "lander-mango",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9"
+  },
+  "scripts": {
+    "dev": "next dev --port 4324",
+    "build": "next build"
+  },
+  "dependencies": {
+    "@fontsource/mukta": "^6.0.0",
+    "@fontsource/rozha-one": "^6.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "typescript": "^7.1.2"
+  }
+}
